@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/_next/static/chunks/158myu8e_yme3.js"],"ViewportBoundary"]
+3:I[97367,["/_next/static/chunks/158myu8e_yme3.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"足球内容工厂 - AI驱动的足球分析平台"}],["$","meta","1",{"name":"description","content":"基于AI的足球比赛预测、赛前分析和数据可视化。v3.0百发百中引擎，每日自动更新。"}],["$","meta","2",{"name":"keywords","content":"足球,AI预测,赛事分析,足球数据,比赛预测"}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"JPaBx3meanOEB0z_gnju1"}
