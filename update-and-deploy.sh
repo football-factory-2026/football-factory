@@ -24,7 +24,7 @@ echo "✅ 数据已同步"
 
 cd "$SCRIPT_DIR"
 echo "🔨 重建网站..."
-npx next build --no-turbopack
+npx next build
 echo "✅ 网站已重建"
 
 # 强制添加 out/ 目录并推送到 gh-pages 分支
