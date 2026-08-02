@@ -101,7 +101,7 @@ export default function TasksPage() {
             {[
               "打开首页 → 在「内容生成」区复制当天文章和文案",
               "按下方清单逐平台发布",
-              "每个平台末尾附上网站链接 https://chic-hamster-398333.netlify.app",
+              "每个平台末尾附上网站链接 https://football-factory-2026.github.io/football-factory",
               "勾选完成",
             ].map((step, i) => (
               <div key={i} className="flex items-start gap-3">
@@ -170,8 +170,8 @@ export default function TasksPage() {
         {/* Tip */}
         <div className="mt-8 bg-accent/10 border border-accent/20 rounded-xl p-4 text-sm text-text-muted">
           💡 <strong>引流关键：</strong>每个平台发布时都要带上你的网站链接
-          <span className="text-accent font-mono"> chic-hamster-398333.netlify.app</span>
-          <CopyButton text="chic-hamster-398333.netlify.app" />
+          <span className="text-accent font-mono"> football-factory-2026.github.io/football-factory</span>
+          <CopyButton text="football-factory-2026.github.io/football-factory" />
         </div>
       </main>
     </div>
